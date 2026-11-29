@@ -134,9 +134,99 @@
   footer .xizmat{color:var(--xira);font-size:13px;margin-bottom:10px}
   footer b{color:var(--xira);letter-spacing:.12em;font-size:11px}
 
+  /* ============ Reklama: Telegram / Instagram ============ */
+  [hidden]{display:none!important}
+  .banner{margin:18px 16px 0}
+  .bk{position:relative;border-radius:20px;padding:16px 15px;border:1.5px solid var(--bch,#ECE8E2);background:var(--bfon,#fff);color:var(--bm,#16181D);overflow:hidden;box-shadow:0 12px 24px rgba(0,0,0,.14);animation:kotar .8s .2s var(--egri) both}
+  .bk:after,.ij:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 40%,rgba(255,255,255,.24) 50%,transparent 60%);transform:translateX(-100%);animation:otish 4.5s ease-in-out infinite;pointer-events:none}
+  .bk h2{font-size:21px;line-height:1.18;color:var(--bt,inherit)}
+  .bk p{font-size:13px;line-height:1.45;margin:7px 0 12px}
+  .bk.rasmli h2{padding-right:60px}
+  .bk.rasmli p{max-width:calc(100% - 92px)}
+  .bk .art{position:absolute;right:2px;bottom:8px;width:108px;pointer-events:none;-webkit-mask-image:radial-gradient(closest-side,#000 68%,transparent 100%);mask-image:radial-gradient(closest-side,#000 68%,transparent 100%);animation:suz 3.6s ease-in-out infinite}
+  .bk .bt{display:flex;gap:10px;position:relative;z-index:2;flex-wrap:wrap}
+  .ij{display:inline-flex;align-items:center;justify-content:center;gap:8px;position:relative;overflow:hidden;text-decoration:none;font-weight:700;font-size:14px;color:#fff;border-radius:30px;padding:9px 15px;box-shadow:0 4px 0 rgba(0,0,0,.25);transition:transform .12s,box-shadow .12s}
+  .ij:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.3)}
+  .ij svg{width:18px;height:18px;flex:none}
+  .ij.tg{background:linear-gradient(#37b3ea,#1c93cf)}
+  .ij.ig{background:linear-gradient(100deg,#f58529,#dd2a7b 50%,#8134af)}
+  .rek{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.6);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);display:flex;align-items:flex-end;justify-content:center}
+  .rk{position:relative;width:100%;max-width:520px;max-height:92vh;overflow:auto;background:var(--oq);color:var(--matn);border-top:2px solid var(--mis);border-radius:30px 30px 0 0;padding:26px 22px calc(18px + env(safe-area-inset-bottom));text-align:center;animation:chiq .7s var(--egri) both}
+  .rk h2{font-size:26px}
+  .rk p{font-size:15.5px;color:var(--xira);line-height:1.45;margin:8px 0 18px}
+  .rk .ij{display:flex;width:100%;font-size:17px;padding:15px;margin-bottom:13px;border-radius:18px}
+  .rx{position:absolute;right:14px;top:12px;width:36px;height:36px;border-radius:50%;border:1px solid var(--chiziq);background:var(--fon);color:var(--matn);font-size:22px;line-height:1}
+  .rk2{border:0;background:none;color:var(--xira);font-size:14.5px;text-decoration:underline;padding:8px}
+
+  /* ============ Menyu turlari (EDMOND CONTROL moduli) ============ */
+  body.mavzu[data-tur=osh]{--fon:#fbf1e2;--oq:#fff8ee;--matn:#2c1608;--xira:#6f5a45;--xira2:#9a8468;--chiziq:#ddc9a2;--mis:#0d2a78;--mis-to:#0d2a78;--mis-och:#e7ebf7;--urg2:#1c43a3;--ustida:#fff;--nom:#10235c;--bfon:linear-gradient(110deg,#fbe3ad,#fdf0d2);--bch:#1c43a3;--bm:#10235c;--bt:#10235c;--ijr:#10235c;--ijc:#1c43a3}
+  body.mavzu[data-tur=res]{--fon:#17171a;--oq:#212125;--matn:#f5ecdc;--xira:#b9ad98;--xira2:#8f856f;--chiziq:#4b4436;--mis:#e8c583;--mis-to:#e8c583;--mis-och:#3a3220;--urg2:#fbe3ac;--ustida:#241a08;--nom:#e8c583;--bfon:#141414;--bch:#e8c583;--bm:#f5ecdc;--bt:#f3d99f;--ijr:#f5ecdc;--ijc:#e8c583}
+  body.mavzu[data-tur=choy]{--fon:#faf3e4;--oq:#fffaf0;--matn:#0f2a1c;--xira:#4f6558;--xira2:#7d8f82;--chiziq:#cfd3bd;--mis:#0b4a30;--mis-to:#0b4a30;--mis-och:#dfeadf;--urg2:#17704a;--ustida:#fff;--nom:#0b3a26;--bfon:linear-gradient(120deg,#0b4a30,#0f5a3c);--bch:#0b4a30;--bm:#f6efdc;--bt:#f6efdc;--ijr:#f6efdc;--ijc:#e9e0c4}
+  body.mavzu[data-tur=shash]{--fon:#141315;--oq:#1f1d20;--matn:#f8efe6;--xira:#bdaea1;--xira2:#908478;--chiziq:#4a3a2e;--mis:#ff7a0f;--mis-to:#ff8c2b;--mis-och:#3a2412;--urg2:#ffa23a;--ustida:#fff;--nom:#f8efe6;--bfon:#121011;--bch:#ff6a0f;--bm:#f8efe6;--bt:#ffe3bd;--ijr:#ff7a1f;--ijc:#ff6a0f}
+  body.mavzu{transition:background .4s}
+  body.mavzu .quti>.muqova,body.mavzu .rkarta{display:none}
+  .th{position:relative;overflow:hidden;text-align:center;padding-top:calc(14px + env(safe-area-inset-top));perspective:900px;font-family:Georgia,"Noto Serif","Times New Roman",serif}
+  .th .stol{position:absolute;right:14px;top:calc(14px + env(safe-area-inset-top));z-index:6;background:var(--fon);color:var(--matn);border:1.5px solid var(--mis);font-family:Inter,sans-serif}
+  .burchak{position:absolute;top:0;width:104px;pointer-events:none;z-index:2}
+  .burchak.c1{left:0;-webkit-mask-image:radial-gradient(130% 130% at 0 0,#000 42%,transparent 68%);mask-image:radial-gradient(130% 130% at 0 0,#000 42%,transparent 68%)}
+  .burchak.c2{right:0;-webkit-mask-image:radial-gradient(130% 130% at 100% 0,#000 42%,transparent 68%);mask-image:radial-gradient(130% 130% at 100% 0,#000 42%,transparent 68%)}
+  body[data-tur=choy] .burchak{animation:shox 6s ease-in-out infinite;transform-origin:top}
+  .belgi2{height:48px;display:flex;justify-content:center;align-items:flex-end;color:var(--mis)}
+  .belgi2 svg{height:44px;animation:suz 4s ease-in-out infinite}
+  .th h1{font-size:36px;line-height:1.1;padding:2px 22px 0;color:var(--nom);overflow-wrap:anywhere;position:relative;z-index:4;animation:kir .8s var(--egri) both}
+  .th h1.uzun{font-size:27px}
+  body[data-tur=res] .th h1{background:linear-gradient(110deg,#c9a35e 20%,#fff1cc 40%,#c9a35e 60%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:yalt 4.5s linear infinite}
+  .turnom{display:flex;align-items:center;justify-content:center;gap:8px;font-size:18px;color:var(--nom);margin:0 0 4px;position:relative;z-index:4}
+  body[data-tur=shash] .turnom{color:var(--mis)}
+  body[data-tur=res] .turnom{color:var(--matn)}
+  .turnom:before,.turnom:after{content:"";width:14px;height:1.5px;background:currentColor}
+  .tm{position:relative;height:clamp(220px,56vw,360px);overflow:hidden;transition:transform .25s ease-out}
+  .tm img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:yaqin 14s ease-in-out infinite alternate}
+  .tm .yoy{position:absolute;left:0;top:-1px;width:100%;height:40px;z-index:3;fill:var(--fon);filter:drop-shadow(0 3px 5px rgba(0,0,0,.18))}
+  .tm canvas{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+  .tm .olov{position:absolute;inset:40% 0 0;z-index:1;background:radial-gradient(60% 70% at 50% 80%,rgba(255,110,10,.35),transparent 70%);mix-blend-mode:screen;animation:lip 1.7s ease-in-out infinite;display:none}
+  body[data-tur=shash] .tm .olov{display:block}
+  body.mavzu .qidiruv{margin-top:-22px;padding-top:14px;position:relative;z-index:4;background:var(--fon);border-radius:26px 26px 0 0;margin-left:0;margin-right:0;padding-left:16px;padding-right:16px}
+  body.mavzu .qidiruv svg{left:31px;margin-top:-2px}
+  body.mavzu .qidiruv input{border-radius:30px;box-shadow:inset 0 2px 6px rgba(0,0,0,.1)}
+  body.mavzu nav{background:var(--fon);margin-top:4px}
+  body.mavzu nav.soya{box-shadow:0 1px 0 var(--chiziq),0 10px 20px -16px rgba(0,0,0,.5)}
+  body.mavzu .tablar{gap:7px;padding-bottom:13px}
+  body.mavzu .tablar a{flex:1 0 auto;text-align:center;border-radius:14px;box-shadow:0 4px 0 rgba(0,0,0,.18);font-weight:700}
+  body.mavzu .tablar a.faol{background:linear-gradient(var(--urg2),var(--mis));border-color:var(--mis);color:var(--ustida)}
+  body.mavzu .banner{margin-top:6px}
+  body[data-tur=shash] .banner .bk{animation:kotar .8s .2s both,chog 2.4s ease-in-out 1s infinite}
+  body.mavzu .bk h2,body.mavzu .rk h2,body.mavzu .oyna h2,body.mavzu .bolimsar h2{font-family:Georgia,"Noto Serif",serif}
+  body.mavzu .bk .ij{background:transparent;border:1.5px solid var(--ijc);color:var(--ijr)}
+  body.mavzu .ro{background:none;box-shadow:none;border-radius:0;display:flex;flex-direction:column;gap:13px;overflow:visible;perspective:800px}
+  body.mavzu .qator{flex-direction:row-reverse;align-items:center;background:var(--oq);border:1.5px solid var(--chiziq);border-radius:20px;padding:6px;gap:13px;box-shadow:0 10px 22px rgba(0,0,0,.16)}
+  body.mavzu .qator:active{background:var(--oq)}
+  body.mavzu .qator::before{display:none}
+  body.mavzu .qator::after{content:"\203A";order:-1;font-size:27px;color:var(--mis);padding-right:6px}
+  body.mavzu .qator .rasm{flex:0 0 132px;height:108px;border-radius:15px;box-shadow:0 8px 16px rgba(0,0,0,.28)}
+  body.mavzu .qator h3{font-size:17px}
+  body.mavzu .qator .nr{margin-top:0;padding-top:6px;color:var(--mis-to)}
+  body.mavzu .oyna{border-top:2px solid var(--mis)}
+  body.mavzu .oyna .yopish{background:linear-gradient(var(--urg2),var(--mis));color:var(--ustida);border-radius:30px}
+  body.mavzu .rasm{background:var(--mis-och);color:var(--mis)}
+  body.mavzu .yopx{background:var(--oq)}
+  .bezak2{height:28px;margin:0 16px 14px;color:var(--mis)}
+  .bezak2 svg{width:100%;height:28px;display:block}
+  @media(max-width:380px){body.mavzu .qator .rasm{flex-basis:112px;height:96px}.th h1{font-size:30px}body.mavzu .tablar a{font-size:13px;padding:9px 12px}}
+  @keyframes suz{50%{transform:translateY(-5px)}}
+  @keyframes kir{from{opacity:0;transform:translateY(18px) rotateX(60deg)}to{opacity:1;transform:none}}
+  @keyframes yalt{from{background-position:120% 0}to{background-position:-100% 0}}
+  @keyframes yaqin{from{transform:scale(1)}to{transform:scale(1.1) translateY(-4px)}}
+  @keyframes otish{0%,60%{transform:translateX(-100%)}90%,100%{transform:translateX(100%)}}
+  @keyframes lip{0%,100%{opacity:.55}30%{opacity:1}55%{opacity:.7}75%{opacity:.95}}
+  @keyframes shox{50%{transform:rotate(1.6deg) scale(1.04)}}
+  @keyframes chog{0%,100%{box-shadow:0 0 6px rgba(255,106,15,.35)}50%{box-shadow:0 0 18px rgba(255,106,15,.8)}}
+  @keyframes chiq{from{opacity:0;transform:translateY(100%)}to{opacity:1;transform:none}}
+
   @media (prefers-reduced-motion:reduce){
     *,*::before,*::after{animation:none!important;transition:none!important}
     .qator,.mk{opacity:1;transform:none}
+    .tm canvas{display:none}
   }
 </style>
 </head>
@@ -178,6 +268,17 @@
     <div class="faktlar" id="faktlar" hidden></div>
   </div>
 
+  <header class="th" id="th" hidden>
+    <img class="burchak c1" id="c1" alt="" hidden><img class="burchak c2" id="c2" alt="" hidden>
+    <div class="belgi2" id="belgi2"></div>
+    <h1 id="tnomi"></h1>
+    <div class="turnom" id="turnom"></div>
+    <div class="tm" id="tm">
+      <svg class="yoy" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H400V30C300 -2 100 -2 0 30Z"/></svg>
+      <img id="trasm" alt=""><div class="olov"></div><canvas id="zarra"></canvas>
+    </div>
+  </header>
+
   <div class="qidiruv">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
     <input id="qidir" type="search" autocomplete="off">
@@ -188,6 +289,12 @@
 
 <main class="quti" id="asosiy"><div class="skelet"><div></div><div></div><div></div></div></main>
 <footer class="quti" id="pastki" hidden></footer>
+
+<div class="rek" id="rek" hidden><div class="rk" role="dialog" aria-modal="true">
+  <button class="rx" id="rx" aria-label="X">&times;</button>
+  <h2>Bizga a'zo bo'ling</h2><p id="rmatn"></p><div id="rtug"></div>
+  <button class="rk2" id="rk2">Keyinroq, menyuni ko'rish</button>
+</div></div>
 
 <div class="parda" id="parda"></div>
 <div class="oyna" id="oyna" role="dialog" aria-modal="true">
@@ -204,22 +311,22 @@
 
 <script>
 (function () {
-  // EDMOND CONTROL Supabase. Kalit ochiq (publishable/anon) вЂ” faqat chy_menyu_ol va chy_rasmlar_ol RPC'larini chaqiradi.
+  // EDMOND CONTROL Supabase. Kalit ochiq (publishable/anon) — faqat chy_menyu_ol va chy_rasmlar_ol RPC'larini chaqiradi.
   var SUPABASE_URL = 'https://csyxsoqiypmgkvoxeqhg.supabase.co';
   var SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNzeXhzb3FpeXBtZ2t2b3hlcWhnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODMwMjg5NTcsImV4cCI6MjA5ODYwNDk1N30.G04OmJMhIHl7Myue2J-ftn3kGxhoUI1wO1oJh4lBeSg';
 
   // ---- Interfeys tarjimalari (taom nomlari choyxona kiritganidek qoladi) ----
   var MATN = {
     uz: { qidir: 'Taom qidirish', mashhur: 'Mashhur', taom: 'taom', bolim: "bo'lim", xizmat: 'xizmat haqi', xizmatTo: "Hisobga {f}% xizmat haqi qo'shiladi",
-          yopish: 'Yopish', topilmadi: 'Hech narsa topilmadi', sum: "so'm", sub: 'Milliy taomlar В· Choyxona', yoq: 'вЂ”',
+          yopish: 'Yopish', topilmadi: 'Hech narsa topilmadi', sum: "so'm", sub: 'Milliy taomlar · Choyxona', yoq: '—',
           qrXato: "QR kod noto'g'ri", qrXato2: 'Stoldagi QR kodni qayta skanerlang.', netXato: "Internetga ulanib bo'lmadi",
           netXato2: 'Wi-Fi yoki mobil internetni tekshirib, sahifani yangilang.', yoqMenyu: 'Menyu topilmadi', sora: "Iltimos, ofitsiantdan so'rang." },
-    ru: { qidir: 'РџРѕРёСЃРє Р±Р»СЋРґ', mashhur: 'РџРѕРїСѓР»СЏСЂРЅРѕРµ', taom: 'Р±Р»СЋРґ', bolim: 'СЂР°Р·РґРµР»РѕРІ', xizmat: 'РѕР±СЃР»СѓР¶РёРІР°РЅРёРµ', xizmatTo: 'Рљ СЃС‡С‘С‚Сѓ РґРѕР±Р°РІР»СЏРµС‚СЃСЏ {f}% Р·Р° РѕР±СЃР»СѓР¶РёРІР°РЅРёРµ',
-          yopish: 'Р—Р°РєСЂС‹С‚СЊ', topilmadi: 'РќРёС‡РµРіРѕ РЅРµ РЅР°Р№РґРµРЅРѕ', sum: 'СЃСѓРј', sub: 'РќР°С†РёРѕРЅР°Р»СЊРЅР°СЏ РєСѓС…РЅСЏ В· Р§Р°Р№С…Р°РЅР°', yoq: 'вЂ”',
-          qrXato: 'РќРµРІРµСЂРЅС‹Р№ QR-РєРѕРґ', qrXato2: 'РћС‚СЃРєР°РЅРёСЂСѓР№С‚Рµ QR-РєРѕРґ РЅР° СЃС‚РѕР»Рµ РµС‰С‘ СЂР°Р·.', netXato: 'РќРµС‚ РїРѕРґРєР»СЋС‡РµРЅРёСЏ Рє РёРЅС‚РµСЂРЅРµС‚Сѓ',
-          netXato2: 'РџСЂРѕРІРµСЂСЊС‚Рµ Wi-Fi РёР»Рё РјРѕР±РёР»СЊРЅС‹Р№ РёРЅС‚РµСЂРЅРµС‚ Рё РѕР±РЅРѕРІРёС‚Рµ СЃС‚СЂР°РЅРёС†Сѓ.', yoqMenyu: 'РњРµРЅСЋ РЅРµ РЅР°Р№РґРµРЅРѕ', sora: 'РџРѕР¶Р°Р»СѓР№СЃС‚Р°, СЃРїСЂРѕСЃРёС‚Рµ РѕС„РёС†РёР°РЅС‚Р°.' },
+    ru: { qidir: 'Поиск блюд', mashhur: 'Популярное', taom: 'блюд', bolim: 'разделов', xizmat: 'обслуживание', xizmatTo: 'К счёту добавляется {f}% за обслуживание',
+          yopish: 'Закрыть', topilmadi: 'Ничего не найдено', sum: 'сум', sub: 'Национальная кухня · Чайхана', yoq: '—',
+          qrXato: 'Неверный QR-код', qrXato2: 'Отсканируйте QR-код на столе ещё раз.', netXato: 'Нет подключения к интернету',
+          netXato2: 'Проверьте Wi-Fi или мобильный интернет и обновите страницу.', yoqMenyu: 'Меню не найдено', sora: 'Пожалуйста, спросите официанта.' },
     en: { qidir: 'Search dishes', mashhur: 'Popular', taom: 'dishes', bolim: 'sections', xizmat: 'service', xizmatTo: 'A {f}% service charge is added to the bill',
-          yopish: 'Close', topilmadi: 'Nothing found', sum: 'UZS', sub: 'Uzbek cuisine В· Teahouse', yoq: 'вЂ”',
+          yopish: 'Close', topilmadi: 'Nothing found', sum: 'UZS', sub: 'Uzbek cuisine · Teahouse', yoq: '—',
           qrXato: 'Invalid QR code', qrXato2: 'Please scan the QR code on your table again.', netXato: 'No internet connection',
           netXato2: 'Check Wi-Fi or mobile data and refresh the page.', yoqMenyu: 'Menu not found', sora: 'Please ask your waiter.' }
   };
@@ -270,6 +377,147 @@
   }
   function holat(a, b) { $('asosiy').innerHTML = '<div class="bosh"><b>' + esc(a) + '</b>' + esc(b) + '</div>'; }
 
+  // ---- Menyu turlari ----
+  var CHIZIQ = 'fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"';
+  var TUR = {
+    osh: { nom: 'Osh markazi', rang: '#fbf1e2', zarra: 'bug', burchak: true, bt: 'Bugungi osh vaqti', bp: "Yangi oshlar, tadbirlar va aksiyalar haqida birinchi bo'lib biling!",
+      belgi: '<svg viewBox="0 0 80 56"><path fill="currentColor" d="M40 4c4 10 16 8 18 18 10 2 14 10 12 20H58c2-12-8-14-18-24-10 10-20 12-18 24H10c-2-10 2-18 12-20 2-10 14-8 18-18zM40 28c8 7 10 10 8 16H32c-2-6 0-9 8-16z"/></svg>' },
+    res: { nom: 'Restoran', rang: '#17171a', zarra: 'nur', bt: 'Maxsus takliflar', bp: 'Yangi taomlar, mavsumiy menyu va chegirmalar haqida xabar oling!',
+      belgi: '<svg viewBox="0 0 80 56" ' + CHIZIQ + ' stroke-width="3"><path d="M40 6c10 12 10 24 0 36-10-12-10-24 0-36zM40 42C24 44 14 32 14 18c12 2 22 10 26 24zM40 42c16 2 26-10 26-24-12 2-22 10-26 24zM18 50h44"/></svg>' },
+    choy: { nom: 'Choyxona', rang: '#faf3e4', zarra: 'barg', burchak: true, bt: 'Choyxona yangiliklari', bp: 'Yangi choy turlari, dasturxon takliflari va aksiyalar haqida biling!',
+      belgi: '<svg viewBox="0 0 80 56" ' + CHIZIQ + ' stroke-width="6"><path d="M18 52V32c0-12 14-14 22-26 8 12 22 14 22 26v20"/></svg>' },
+    shash: { nom: 'Shashlikxona', rang: '#141315', zarra: 'uchqun', bt: 'Mangaldagi yangiliklar', bp: 'Yangi shashlik turlari, mavsumiy takliflar va aksiyalar haqida biling!',
+      belgi: '<svg viewBox="0 0 80 56" ' + CHIZIQ + ' stroke-width="2.6"><path d="M40 4c2 10 14 14 12 26a12 12 0 0 1-24 0c0-6 4-8 6-14 3 4 5 5 5 8 3-6 3-12 1-20z" fill="currentColor" stroke="none"/><path d="M8 44l64 8M8 52l64-8"/></svg>' }
+  };
+  function bezak(tur) {
+    if (tur === 'osh' || tur === 'choy') return '<svg><defs><pattern id="b2" width="30" height="28" patternUnits="userSpaceOnUse"><path d="M15 2l12 12-12 12L3 14zM15 8l6 6-6 6-6-6zM0 14h3M27 14h3" fill="none" stroke="currentColor" stroke-width="1.5"/></pattern></defs><rect width="100%" height="28" fill="url(#b2)"/></svg>';
+    return '<svg viewBox="0 0 400 28" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M40 14H172M228 14H360M200 3l11 11-11 11-11-11z"/></svg>';
+  }
+  var joriyTur = '';
+  function mavzuQoy(tur, nomi) {
+    var t = TUR[tur];
+    joriyTur = t ? tur : '';
+    document.body.classList.toggle('mavzu', !!t);
+    if (t) document.body.setAttribute('data-tur', tur); else document.body.removeAttribute('data-tur');
+    $('th').hidden = !t;
+    var joy = t ? $('th') : document.querySelector('.muqova .ust');
+    if ($('stol').parentNode !== joy) joy.appendChild($('stol'));
+    document.querySelector('meta[name=theme-color]').setAttribute('content', t ? t.rang : '#B5611C');
+    if (!t) { zarraBoshla(); return; }
+    $('tnomi').textContent = nomi;
+    $('tnomi').classList.toggle('uzun', nomi.length > 12);
+    $('turnom').textContent = t.nom;
+    $('belgi2').innerHTML = t.belgi;
+    if ($('trasm').getAttribute('src') !== 'rasm/' + tur + '.jpg') $('trasm').src = 'rasm/' + tur + '.jpg';
+    ['c1', 'c2'].forEach(function (c) { $(c).hidden = !t.burchak; if (t.burchak) $(c).src = 'rasm/' + tur + '_' + c + '.jpg'; });
+    zarraBoshla();
+  }
+
+  // ---- Reklama. Faqat t.me va instagram.com havolalari qabul qilinadi. ----
+  var IK = {
+    tg: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3L18.7 19.5c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.5-.6-.2L6.2 13.2 1.4 11.7c-1-.3-1.1-1 .2-1.5L20.5 2.9c.9-.3 1.6.2 1.4 1.4z"/></svg>',
+    ig: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" stroke="none"/></svg>'
+  };
+  function havolalar(dz) {
+    var l = [];
+    if (/^https:\/\/t\.me\/[A-Za-z0-9_+\/-]+$/.test(dz.telegram || '')) l.push({ k: 'tg', url: dz.telegram, qisqa: 'Telegram', uzun: "Telegramga a'zo bo'lish" });
+    if (/^https:\/\/instagram\.com\/[A-Za-z0-9._]+$/.test(dz.instagram || '')) l.push({ k: 'ig', url: dz.instagram, qisqa: 'Instagram', uzun: 'Instagramda kuzatish' });
+    return l;
+  }
+  function tugma(h, matn) {
+    return '<a class="ij ' + h.k + '" href="' + esc(h.url) + '" target="_blank" rel="noopener noreferrer">' + IK[h.k] + '<span>' + esc(matn) + '</span></a>';
+  }
+  function reklamaMatni(dz) {
+    return dz.matn || (TUR[dz.tur] ? TUR[dz.tur].bp : "Yangi taomlar va aksiyalar haqida birinchi bo'lib biling!");
+  }
+  function banner(dz, l) {
+    if (!l.length) return '';
+    var t = TUR[dz.tur];
+    return '<div class="banner" data-mashhur><div class="bk' + (t ? ' rasmli' : '') + '"><h2>' + esc(t ? t.bt : 'Bizni kuzatib boring') + '</h2><p>' + esc(reklamaMatni(dz)) + '</p><div class="bt">' +
+      l.map(function (h) { return tugma(h, h.qisqa); }).join('') + '</div>' + (t ? '<img class="art" alt="" src="rasm/' + dz.tur + '_b.jpg">' : '') + '</div></div>';
+  }
+  var oynaVaqti = null;
+  function oynaYop() { clearTimeout(oynaVaqti); $('rek').hidden = true; }
+  // A'zolik oynasi bitta telefonda 12 soatda bir marta chiqadi.
+  function oynaRejala(dz, l) {
+    clearTimeout(oynaVaqti);
+    if (!dz.oyna || !l.length) { $('rek').hidden = true; return; }
+    var k = 'menyu_rek_' + kod, oldin = +kesh(k) || 0;
+    if (Date.now() - oldin < 12 * 3600 * 1000) return;
+    $('rmatn').textContent = reklamaMatni(dz);
+    $('rtug').innerHTML = l.map(function (h) { return tugma(h, h.uzun); }).join('');
+    oynaVaqti = setTimeout(function () {
+      if ($('oyna').classList.contains('ochiq')) return;
+      $('rek').hidden = false; kesh(k, Date.now());
+    }, 1500);
+  }
+  $('rx').addEventListener('click', oynaYop);
+  $('rk2').addEventListener('click', oynaYop);
+  $('rek').addEventListener('click', function (e) { if (e.target === $('rek')) oynaYop(); });
+
+  // ---- Muqova zarralari: bug', oltin nur, barg, uchqun ----
+  var cv = $('zarra'), g = cv.getContext('2d'), Z = [], W = 0, H = 0, kadr = 0;
+  var sokin = window.matchMedia && window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function son(a, b) { return a + Math.random() * (b - a); }
+  function zarraYangi(k, boshi) {
+    var p = { k: k, f: son(0, 6.28), t: boshi ? son(0, 1) : 0 };
+    if (k === 'bug') { p.x = son(.3, .7) * W; p.y = son(.45, .75) * H; p.s = son(14, 30); p.vx = son(-.15, .15); p.vy = son(-.7, -.35); p.d = son(.003, .006); }
+    if (k === 'nur') { p.x = son(0, W); p.y = son(0, H); p.s = son(1.5, 7); p.vx = son(-.1, .1); p.vy = son(-.2, -.05); p.d = son(.003, .008); }
+    if (k === 'barg') { p.x = son(0, W); p.y = son(-.2, .4) * H; p.s = son(4, 8); p.vx = son(.15, .55); p.vy = son(.3, .8); p.d = son(.0025, .005); }
+    if (k === 'uchqun') { p.x = son(.1, .9) * W; p.y = son(.65, .95) * H; p.s = son(.8, 2.6); p.vx = son(-.35, .35); p.vy = son(-1.8, -.6); p.d = son(.006, .016); }
+    return p;
+  }
+  function zarraBoshla() {
+    cancelAnimationFrame(kadr); kadr = 0; Z = [];
+    if (!joriyTur || sokin) return;
+    W = cv.width = $('tm').clientWidth; H = cv.height = $('tm').clientHeight;
+    var k = TUR[joriyTur].zarra, n = { bug: 16, nur: 24, barg: 12, uchqun: 40 }[k], i;
+    for (i = 0; i < n; i++) Z.push(zarraYangi(k, true));
+    if (k === 'uchqun') for (i = 0; i < 8; i++) Z.push(zarraYangi('bug', true));
+    zarraYur();
+  }
+  function zarraYur() {
+    kadr = requestAnimationFrame(zarraYur);
+    // Muqova ekrandan chiqib ketganda chizilmaydi (batareya tejaladi).
+    if ($('tm').getBoundingClientRect().bottom < 0) return;
+    g.clearRect(0, 0, W, H);
+    Z.forEach(function (p, i) {
+      p.t += p.d; p.f += .03; p.x += p.vx + Math.sin(p.f) * .35; p.y += p.vy;
+      if (p.t >= 1) { Z[i] = zarraYangi(p.k, false); return; }
+      var a = Math.sin(p.t * Math.PI), q, s;
+      if (p.k === 'bug' || p.k === 'nur') {
+        s = p.k === 'bug' ? p.s * (1 + p.t * 1.6) : p.s * 2;
+        q = g.createRadialGradient(p.x, p.y, 0, p.x, p.y, s);
+        q.addColorStop(0, p.k === 'bug' ? 'rgba(255,255,255,' + a * .16 + ')' : 'rgba(255,222,150,' + a * .8 + ')');
+        q.addColorStop(1, p.k === 'bug' ? 'rgba(255,255,255,0)' : 'rgba(255,200,100,0)');
+        g.fillStyle = q; g.beginPath(); g.arc(p.x, p.y, s, 0, 7); g.fill();
+      } else if (p.k === 'barg') {
+        g.save(); g.translate(p.x, p.y); g.rotate(p.f * .8); g.fillStyle = 'rgba(110,160,60,' + a * .9 + ')';
+        g.beginPath(); g.moveTo(-p.s, 0); g.quadraticCurveTo(0, -p.s * .7, p.s, 0); g.quadraticCurveTo(0, p.s * .7, -p.s, 0); g.fill(); g.restore();
+      } else {
+        g.fillStyle = 'rgba(255,' + (130 + (p.f * 20 % 90 | 0)) + ',30,' + a + ')';
+        g.beginPath(); g.arc(p.x, p.y, p.s, 0, 7); g.fill();
+      }
+    });
+  }
+  var eniOldin = window.innerWidth;
+  window.addEventListener('resize', function () { if (window.innerWidth !== eniOldin) { eniOldin = window.innerWidth; zarraBoshla(); } });
+
+  // ---- 3D egilish (faqat menyu turlarida) ----
+  function egish(el, e, kuch) {
+    var r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    el.style.transform = 'perspective(800px) rotateY(' + x * kuch + 'deg) rotateX(' + (-y * kuch) + 'deg) scale(1.02)';
+  }
+  var egilgan = null;
+  function tekisla() { if (egilgan) { egilgan.style.transform = ''; egilgan = null; } }
+  document.addEventListener('pointermove', function (e) {
+    if (!joriyTur || sokin || !e.target.closest) return;
+    var el = e.target.closest('.tm, .qator.korindi');
+    if (el !== egilgan) tekisla();
+    if (el) { el.style.transitionDelay = ''; egilgan = el; egish(el, e, 10); }
+  }, { passive: true });
+  ['pointerup', 'pointercancel', 'pointerleave'].forEach(function (n) { document.addEventListener(n, tekisla, { passive: true }); });
+
   function chiz(d) {
     joriy = d;
     var m = d.menyu || {};
@@ -290,18 +538,25 @@
     kat.forEach(function (k) { k.taomlar.forEach(function (t) { t._kat = k.nomi; t._ki = k.ki; taomlar[t.id] = t; jami++; }); });
 
     var foiz = +m.xizmat_foiz || 0;
+    var dz = m.dizayn || {};
+    mavzuQoy(dz.tur, d.nomi || 'Menyu');
+    var havola = havolalar(dz);
+    // Xizmat haqi 0 bo'lsa (yo'q yoki kassada yashirilgan) umuman ko'rsatilmaydi.
+    $('faktlar').style.gridTemplateColumns = 'repeat(' + (foiz ? 3 : 2) + ',1fr)';
     $('faktlar').innerHTML =
       '<div class="fakt"><b>' + jami + '</b><span>' + T('taom') + '</span></div>' +
       '<div class="fakt"><b>' + kat.length + '</b><span>' + T('bolim') + '</span></div>' +
-      '<div class="fakt"><b>' + (foiz ? foiz + '%' : T('yoq')) + '</b><span>' + T('xizmat') + '</span></div>';
+      (foiz ? '<div class="fakt"><b>' + foiz + '%</b><span>' + T('xizmat') + '</span></div>' : '');
     $('faktlar').hidden = false;
 
     // Mashhur: rasmli taomlar oldinda, har bo'limdan bittadan
     var tanlov = [];
     kat.forEach(function (k) { tanlov.push(k.taomlar.filter(function (t) { return t.rasm; })[0] || k.taomlar[0]); });
 
-    var html = '<div class="blok" data-mashhur><div class="bolimsar"><h2>' + T('mashhur') + '</h2></div><div class="gor">';
-    tanlov.slice(0, 8).forEach(function (t, i) {
+    var turli = !!TUR[dz.tur];
+    var html = banner(dz, havola);
+    html += '<div class="blok" data-mashhur' + (turli ? ' hidden' : '') + '><div class="bolimsar"><h2>' + T('mashhur') + '</h2></div><div class="gor">';
+    (turli ? [] : tanlov.slice(0, 8)).forEach(function (t, i) {
       html += '<div class="mk" data-id="' + esc(t.id) + '" style="transition-delay:' + i * 70 + 'ms"><div style="position:relative">' +
         '<span class="belgi">' + T('mashhur') + '</span>' + rasmHtml(t) + '</div>' +
         '<div class="nom">' + esc(t.nomi) + '</div><div class="nr">' + narx(t) + '</div></div>';
@@ -324,13 +579,14 @@
     $('tablar').innerHTML = tab;
     $('nav').hidden = false;
     $('asosiy').innerHTML = html;
-    $('pastki').innerHTML = (foiz ? '<div class="xizmat">' + T('xizmatTo').replace('{f}', foiz) + '</div>' : '') + '<b>EDMOND CONTROL</b>';
+    $('pastki').innerHTML = (foiz ? '<div class="xizmat">' + T('xizmatTo').replace('{f}', foiz) + '</div>' : '') + (turli ? '<div class="bezak2">' + bezak(dz.tur) + '</div><b>MEZBON · EDMOND CONTROL</b>' : '<b>EDMOND CONTROL</b>');
     $('pastki').hidden = false;
     $('oYop').textContent = T('yopish');
 
     kuzat();
     rasmlar(rasmKesh);
     if ($('qidir').value) filtr($('qidir').value);
+    oynaRejala(dz, havola);
   }
 
   function faolTab(i) {
@@ -449,7 +705,7 @@
     var el = document.documentElement, sora = el.requestFullscreen || el.webkitRequestFullscreen;
     if (!sora || !/Android/i.test(navigator.userAgent)) return;
     function bir(e) {
-      if (e.target.closest && e.target.closest('input')) return;
+      if (e.target.closest && e.target.closest('input, a.ij, .rek')) return;
       document.removeEventListener('click', bir, true);
       if (document.fullscreenElement || document.webkitFullscreenElement) return;
       try { var p = sora.call(el, { navigationUI: 'hide' }); if (p && p.catch) p.catch(function () {}); } catch (x) {}
@@ -460,7 +716,9 @@
   // ---- Namuna: ?demo=1 ----
   if (demo) {
     if (!stol) stolKorsat('Stol 6');
-    chiz({ nomi: 'Qodir aka choyxona', yangilangan: new Date().toISOString(), menyu: { xizmat_foiz: 10, kategoriyalar: [
+    var tur = q.get('tur');
+    var sinov = TUR[tur] ? { tur: tur, telegram: 'https://t.me/telegram', instagram: 'https://instagram.com/instagram', oyna: q.get('oyna') === '1' } : undefined;
+    chiz({ nomi: 'Qodir aka choyxona', yangilangan: new Date().toISOString(), menyu: { xizmat_foiz: q.get('xizmat') === '0' ? 0 : 10, dizayn: sinov, kategoriyalar: [
       { id: 'a', nomi: 'Oshlar', taomlar: [
         { id: '1', nomi: 'Choyxona palov', tavsif: 'Devzira guruch, qazi va bedana tuxumi bilan, qozonda damlangan', narx: 45000, olchov: 'porsiya' },
         { id: '2', nomi: "To'y oshi", tavsif: "Mayiz, no'xat va yumshoq mol go'shti bilan", narx: 40000, olchov: 'porsiya' },
